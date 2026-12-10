@@ -52,11 +52,19 @@ Please review and verify all details with the appropriate authorities.`;
     result.hidden = false;
 });
 
+
 downloadBtn.addEventListener("click", function() {
     const content = output.textContent;
-    const blob = new Blob([content], {
-        type: "text/plain;charset=utf-8"
-    });
+
+    if (!content.trim()) {
+        alert("Please prepare the draft first.");
+        return;
+    }
+
+    const blob = new Blob(
+        ["\uFEFF" + content],
+        { type: "text/plain;charset=utf-8" }
+    );
 
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
@@ -66,7 +74,7 @@ downloadBtn.addEventListener("click", function() {
 
     document.body.appendChild(link);
     link.click();
-    link.remove();
+    document.body.removeChild(link);
 
-    URL.revokeObjectURL(url);
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
 });
