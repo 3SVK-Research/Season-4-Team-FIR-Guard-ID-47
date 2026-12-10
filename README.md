@@ -1,18 +1,40 @@
-# 🚀 3SVK Season 4 Workspace — Team FIR Guard
+# AI FIR Guard
 
-Welcome to the official project repository for Team FIR Guard in the 3SVK National Research & Innovation Challenge Season 4.
+**An Intelligent Framework for FIR Assistance and Public-Service Support**
 
-- **Team Roster & Details**
-  - **Team Name / ID:** FIR Guard (ID: 47)
-  - **Team Leader:** Kantheti Yogitha (NRI Institute of Technology, Agiripally) — [GitHub Profile](https://github.com/yogithakantheti07-dotcom)
-  - **Team Member:** Kundeti Venkata Kishore (NRI Institute of Technology, Agiripally)
+## About the Project
+AI FIR Guard is a prototype designed to help users organize incident details and prepare a structured preliminary complaint draft.
 
----
+## Key Features
+- Simple incident details form.
+- English and Telugu language options.
+- Input validation.
+- Structured complaint draft generation.
+- Downloadable text report.
 
-## 📦 Repository Structure & Submission Requirements
+## Technology Stack
+- HTML
+- CSS
+- JavaScript
 
-All project components must be committed inside this repository:
+## Project Structure
+```text
+src/
+├── index.html
+├── style.css
+├── script.js
+└── assets/
+    └── architecture.mmd
+paper.md
+README.md
+LICENSE
+```
 
-- `paper.md` — Technical Write-up / Research Paper submission
-- `/src/` — Source Code, Jupyter Notebooks, and Implementation Scripts
-- `/assets/` — Diagrams, Documentation, and Media Assets
+## Current Implementation
+The current prototype uses client-side JavaScript to validate user input, format a preliminary draft, and download it as a text file.
+
+## Disclaimer
+This tool is an educational prototype. It does not register an official FIR, provide legal advice, or replace assistance from authorized law-enforcement personnel.
+
+## Research Paper
+See [paper.md](paper.md) for the research manuscript.
